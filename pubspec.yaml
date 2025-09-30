@@ -41,6 +41,8 @@ dependencies:
   flutter_staggered_animations: ^1.1.1
   lottie: ^3.3.1
   device_info_plus: ^11.5.0
+  animated_text_kit: ^4.2.3
+  google_fonts: ^6.3.1
 
 
 
@@ -87,6 +89,9 @@ flutter:
     - assets/rejected.png
     - assets/icon.png
     - assets/Loading animation blue.json
+    - assets/logo2.png
+    - assets/hrms.png
+    - assets/Welcome.json
 
 
 

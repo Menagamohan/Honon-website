@@ -21,15 +21,14 @@ android {
     }
 
     defaultConfig {
-        // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "com.example.hanon"
-        // You can update the following values to match your application needs.
-        // For more information, see: https://flutter.dev/to/review-gradle-config.
-        minSdk = 23
+        applicationId = "com.example.app"
+        minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
-        versionCode = flutter.versionCode
-        versionName = flutter.versionName
+        versionCode = project.findProperty("flutter.versionCode")?.toString()?.toInt() ?: 1
+        versionName = project.findProperty("flutter.versionName")?.toString() ?: "1.0"
+
     }
+
 
     buildTypes {
         release {
